@@ -1,0 +1,7 @@
+config BR2_PACKAGE_SFML
+	bool "sfml"
+	depends on BR2_INSTALL_LIBSTDCPP
+	help
+	  Simple and Fast Multimedia Library.
+
+	  http://www.sfml-dev.org
