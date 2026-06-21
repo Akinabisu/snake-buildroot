@@ -1,6 +1,2 @@
-menu "Snake"
-
-    source "$BR2_EXTERNAL_SNAKE_PROJECT_PATH/package/sfml/Config.in"
-    source "$BR2_EXTERNAL_SNAKE_PROJECT_PATH/package/snake/Config.in"
-
-endmenu
+source "$BR2_EXTERNAL_SNAKE_PATH/package/sfml/Config.in"
+source "$BR2_EXTERNAL_SNAKE_PATH/package/snake/Config.in"

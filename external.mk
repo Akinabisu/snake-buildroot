@@ -1,1 +1,1 @@
-include $(BR2_EXTERNAL_SNAKE_PROJECT_PATH)/package/*/*.mk
+include $(BR2_EXTERNAL_SNAKE_PATH)/package/*/*.mk
